@@ -1,0 +1,528 @@
+{
+  "image": "LUNA_atlas_224px.png",
+  "frameWidth": 224,
+  "frameHeight": 224,
+  "columns": 10,
+  "rows": [
+    "front",
+    "back",
+    "left",
+    "right"
+  ],
+  "frames": [
+    {
+      "name": "front_idle_0",
+      "x": 0,
+      "y": 0,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "front_walk_0",
+      "x": 224,
+      "y": 0,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "front_walk_1",
+      "x": 448,
+      "y": 0,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "front_walk_2",
+      "x": 672,
+      "y": 0,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "front_walk_3",
+      "x": 896,
+      "y": 0,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "front_sit_0",
+      "x": 1120,
+      "y": 0,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "front_work_0",
+      "x": 1344,
+      "y": 0,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "front_work_1",
+      "x": 1568,
+      "y": 0,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "front_work_2",
+      "x": 1792,
+      "y": 0,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "front_work_3",
+      "x": 2016,
+      "y": 0,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "back_idle_0",
+      "x": 0,
+      "y": 224,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "back_walk_0",
+      "x": 224,
+      "y": 224,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "back_walk_1",
+      "x": 448,
+      "y": 224,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "back_walk_2",
+      "x": 672,
+      "y": 224,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "back_walk_3",
+      "x": 896,
+      "y": 224,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "back_sit_0",
+      "x": 1120,
+      "y": 224,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "back_work_0",
+      "x": 1344,
+      "y": 224,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "back_work_1",
+      "x": 1568,
+      "y": 224,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "back_work_2",
+      "x": 1792,
+      "y": 224,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "back_work_3",
+      "x": 2016,
+      "y": 224,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "left_idle_0",
+      "x": 0,
+      "y": 448,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "left_walk_0",
+      "x": 224,
+      "y": 448,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "left_walk_1",
+      "x": 448,
+      "y": 448,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "left_walk_2",
+      "x": 672,
+      "y": 448,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "left_walk_3",
+      "x": 896,
+      "y": 448,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "left_sit_0",
+      "x": 1120,
+      "y": 448,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "left_work_0",
+      "x": 1344,
+      "y": 448,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "left_work_1",
+      "x": 1568,
+      "y": 448,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "left_work_2",
+      "x": 1792,
+      "y": 448,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "left_work_3",
+      "x": 2016,
+      "y": 448,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "right_idle_0",
+      "x": 0,
+      "y": 672,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "right_walk_0",
+      "x": 224,
+      "y": 672,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "right_walk_1",
+      "x": 448,
+      "y": 672,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "right_walk_2",
+      "x": 672,
+      "y": 672,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "right_walk_3",
+      "x": 896,
+      "y": 672,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "right_sit_0",
+      "x": 1120,
+      "y": 672,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "right_work_0",
+      "x": 1344,
+      "y": 672,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "right_work_1",
+      "x": 1568,
+      "y": 672,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "right_work_2",
+      "x": 1792,
+      "y": 672,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    },
+    {
+      "name": "right_work_3",
+      "x": 2016,
+      "y": 672,
+      "w": 224,
+      "h": 224,
+      "origin": {
+        "x": 112,
+        "y": 211
+      }
+    }
+  ],
+  "animations": {
+    "front_idle": [
+      "front_idle_0"
+    ],
+    "front_walk": [
+      "front_walk_0",
+      "front_walk_1",
+      "front_walk_2",
+      "front_walk_3"
+    ],
+    "front_sit": [
+      "front_sit_0"
+    ],
+    "front_work": [
+      "front_work_0",
+      "front_work_1",
+      "front_work_2",
+      "front_work_3"
+    ],
+    "back_idle": [
+      "back_idle_0"
+    ],
+    "back_walk": [
+      "back_walk_0",
+      "back_walk_1",
+      "back_walk_2",
+      "back_walk_3"
+    ],
+    "back_sit": [
+      "back_sit_0"
+    ],
+    "back_work": [
+      "back_work_0",
+      "back_work_1",
+      "back_work_2",
+      "back_work_3"
+    ],
+    "left_idle": [
+      "left_idle_0"
+    ],
+    "left_walk": [
+      "left_walk_0",
+      "left_walk_1",
+      "left_walk_2",
+      "left_walk_3"
+    ],
+    "left_sit": [
+      "left_sit_0"
+    ],
+    "left_work": [
+      "left_work_0",
+      "left_work_1",
+      "left_work_2",
+      "left_work_3"
+    ],
+    "right_idle": [
+      "right_idle_0"
+    ],
+    "right_walk": [
+      "right_walk_0",
+      "right_walk_1",
+      "right_walk_2",
+      "right_walk_3"
+    ],
+    "right_sit": [
+      "right_sit_0"
+    ],
+    "right_work": [
+      "right_work_0",
+      "right_work_1",
+      "right_work_2",
+      "right_work_3"
+    ]
+  }
+}
